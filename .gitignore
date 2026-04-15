@@ -1,0 +1,27 @@
+# Environment Variables
+.env
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Vector DB & Data
+data/faiss_index/
+*.index
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+
+# Large Archives
+*.zip
+*.tar.gz

@@ -1,0 +1,43 @@
+{
+  "compliance_card_version": "1.0",
+  "standard": "EU AI Act (Regulation 2024/1689)",
+  "system_description": "An AI system for recruitment that scores candidate CVs and predicts job performance for hiring decisions.",
+  "risk_classification": "High Risk",
+  "data_type": "CV data and job performance predictions",
+  "confidence_score": 0.8,
+  "reasoning_summary": "The AI system is classified as high-risk because it is used for employment (hiring/recruitment) purposes, which is a critical area that requires strict compliance with the EU AI Act. The compliance issues identified are related to the lack of transparency, insufficient data quality and governance, a",
+  "compliance_issues": [
+    {
+      "item": "Lack of transparency in AI decision-making",
+      "explanation": "The AI system should provide comprehensible information on how it was developed and how it performs throughout its lifetime to enable traceability and verify compliance with the requirements established under Regulation (EU) 2018/1725, as stated in Article 10(2), point (g) of Regulation (EU) 2018/1725."
+    },
+    {
+      "item": "Insufficient data quality and governance",
+      "explanation": "The AI system should be developed on the basis of training, validation, and testing datasets that meet the quality criteria referred to in paragraphs 2 to 5 of Article 105 of the EU AI Act."
+    },
+    {
+      "item": "Inadequate technical and organisational measures",
+      "explanation": "The deployers of the high-risk AI system should take appropriate technical and organisational measures to ensure they use the system in accordance with the instructions for use accompanying the system, pursuant to paragraphs of Article 171 of the EU AI Act."
+    }
+  ],
+  "mitigation_steps": [
+    "Implement transparent AI decision-making processes",
+    "Ensure high-quality training, validation, and testing datasets",
+    "Establish adequate technical and organisational measures to ensure compliance with the EU AI Act"
+  ],
+  "relevant_articles": [
+    "Article 40: Article10(2), point (g) ofRegulation (EU) 2018/1725. (71) Havingcomprehensibleinformationonhow high-riskAIsystemshave beendevelopedandhowtheyperform throughouttheirlifetimeisessentialtoenabletraceabilityofthosesystems, verifycompliancewiththerequirem",
+    "Article 76: Article2, point (4) ofRegulation (EU) No1025/2012, providingmeanstocomply withcertainrequirementsestablishedunderthisRegulation; (29) \u2018trainingdata\u2019 meansdatausedf ortraininganAIsystemthroughfittingitslearnableparameters; (30) \u2018validationdata\u2019 meansd",
+    "Article 82: Article4, point (4), ofRegulation (EU) 2016/679; (53) \u2018real-worldtestingplan\u2019 meansa documentthatdescribestheobjectives, methodology , geographical, populationandt emporalscope, monitoring, organisationandconductoft estinginreal-worldconditions; (54)",
+    "Article 105: Article10Dataanddata gov ernance1. High-riskAIsystemswhichmake useoftechniquesinvolvingthetrainingofAImodelswithdatashallbedevelopedonthebasisoftraining, validationandtestingdatasetsthatmeetthequalitycriteriarefer redt oinparagraphs2 to5 wheneversuch",
+    "Article 171: Article26Obligationsofdeploy ersofhigh-riskAIsystems1. Deploy ersofhigh-riskAIsystemsshalltake appropriatetechnicalandorganisationalmeasurestoensuretheyusesuch systemsinaccordancewiththeinstructionsf oruseaccompanyingthesystems, pursuantt oparagraphs"
+  ],
+  "audit_status": "NON_COMPLIANT_REQUIRES_ACTION",
+  "validation_metrics": {
+    "faithfulness": 0.6667,
+    "answer_relevance": 1.0,
+    "context_precision": 0.0,
+    "overall_score": 0.6167,
+    "grade": "Acceptable"
+  }
+}
